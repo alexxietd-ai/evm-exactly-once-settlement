@@ -1,41 +1,31 @@
 No files changed, compilation skipped
 
 Ran 4 tests for test/JobEscrow.t.sol:JobEscrowTest
-[PASS] test_no_double_fund() (gas: 143098)
-[PASS] test_refund_after_deadline_only_and_excludes_release() (gas: 131137)
-[PASS] test_release_once() (gas: 157725)
-[PASS] test_release_requires_settler_and_hash() (gas: 139399)
-Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 316.20µs (158.97µs CPU time)
+[PASS] test_no_double_fund() (gas: 189162)
+[PASS] test_refund_after_deadline_only_and_excludes_release() (gas: 250529)
+[PASS] test_release_once() (gas: 253913)
+[PASS] test_release_requires_settler_and_hash() (gas: 209656)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 1.53ms (1.96ms CPU time)
 
-Ran 2 tests for test/JobEscrow.invariant.t.sol:JobEscrowInvariant
-[PASS] invariant_balance_equals_locked() (runs: 256, calls: 16384, reverts: 0)
+Ran 1 test for test/JobEscrow.invariant.t.sol:JobEscrowInvariant
+[PASS]
+JobEscrowInvariant invariants:
+[PASS] invariant_balance_equals_locked
+[PASS] invariant_settled_at_most_once
+ JobEscrowInvariant invariants (runs: 256, calls: 16384, reverts: 0)
 
 ╭----------+----------+-------+---------+----------╮
 | Contract | Selector | Calls | Reverts | Discards |
 +==================================================+
 | Handler  | fund     | 4094  | 0       | 0        |
 |----------+----------+-------+---------+----------|
-| Handler  | refund   | 4115  | 0       | 0        |
+| Handler  | refund   | 4103  | 0       | 0        |
 |----------+----------+-------+---------+----------|
-| Handler  | release  | 4000  | 0       | 0        |
+| Handler  | release  | 4093  | 0       | 0        |
 |----------+----------+-------+---------+----------|
-| Handler  | warp     | 4175  | 0       | 0        |
+| Handler  | warp     | 4094  | 0       | 0        |
 ╰----------+----------+-------+---------+----------╯
 
-[PASS] invariant_settled_at_most_once() (runs: 256, calls: 16384, reverts: 0)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 4.06s (4.06s CPU time)
 
-╭----------+----------+-------+---------+----------╮
-| Contract | Selector | Calls | Reverts | Discards |
-+==================================================+
-| Handler  | fund     | 4092  | 0       | 0        |
-|----------+----------+-------+---------+----------|
-| Handler  | refund   | 4105  | 0       | 0        |
-|----------+----------+-------+---------+----------|
-| Handler  | release  | 4148  | 0       | 0        |
-|----------+----------+-------+---------+----------|
-| Handler  | warp     | 4039  | 0       | 0        |
-╰----------+----------+-------+---------+----------╯
-
-Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 3.42s (5.52s CPU time)
-
-Ran 2 test suites in 3.43s (3.42s CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)
+Ran 2 test suites in 4.06s (4.06s CPU time): 5 tests passed, 0 failed, 0 skipped (5 total tests)

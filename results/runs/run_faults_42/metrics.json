@@ -43,32 +43,33 @@
   "provider_balances_match_expected": true,
   "escrow_balance_after_wei": 0,
   "unsettled_correct_jobs_60s_after_final_restart": 0,
-  "seconds_final_restart_to_all_settled": 0.43,
+  "seconds_final_restart_to_all_settled": 2.44,
   "duplicate_submissions": 10,
   "duplicate_submissions_rejected_without_payout": 10,
-  "first_submissions_needing_client_retry_after_crash": 40,
+  "first_submissions_needing_client_retry_after_crash": 61,
   "first_submission_outcomes": {
-    "accepted": 91,
-    "duplicate": 4
+    "duplicate": 2,
+    "accepted": 93
   },
   "wrong_results_rejected": 5,
   "rpc_faults_planned": 5,
   "rpc_faults_injected": 5,
   "rpc_faults_by_mode": {
+    "drop_after": 2,
     "http_502": 1,
-    "drop_before": 2,
-    "drop_after": 2
+    "drop_before": 2
   },
   "db_chain_agreement": "100/100",
   "settlement_txs_sent": 95,
   "settlement_txs_reverted": 0,
   "latency_submit_to_settled_s": {
-    "p50": 0.056,
-    "p95": 0.241,
-    "max": 0.409,
+    "p50": 0.077,
+    "p95": 0.644,
+    "max": 0.661,
     "n": 95
   },
-  "settle_span_s": 8.502,
-  "throughput_jobs_per_s": 11.17,
-  "submission_phase_s": 8.42
+  "settle_span_s": 21.929,
+  "throughput_jobs_per_s": 4.33,
+  "submission_phase_s": 22.02,
+  "submission_gate_wait_s": 13.4
 }
