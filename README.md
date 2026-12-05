@@ -59,8 +59,13 @@ correctness check matched (0 double payouts, 95 released + 5 refunded, 10/10 dup
 rejected, 5/5 RPC faults, DB ↔ chain 100/100, 95 txs, 0 reverted), but only 21, 23 and 21 of
 the 25 planned kills fired. The missed kills were crash-point kills late in the plan: the work
 ran out before their crash point was reached, so the harness timed them out and recorded them
-as not fired. Restarts were slower on this machine; the harness does not yet guarantee every
-planned kill fires. Details in `notes/LOG.md`.
+as not fired. Restarts were slower on this machine.
+
+Harness fix (2026-12-05): in fault mode, submissions now wait (at most 1.5 s each) for the kill
+plan to keep pace, so it finishes while work is still arriving; fault runs therefore submit at
+*up to* 12/s. With the fix, on the same Mac, seeds 7/11/23/42 all passed with 25/25 kills
+fired and every other check as above (gate wait 1.4–13.4 s per run). The runs in `results/`
+predate the fix. Details in `notes/LOG.md`.
 
 Numbers: `results/metrics.json`; per-run data: `results/runs/`; plots: `results/plots/`.
 

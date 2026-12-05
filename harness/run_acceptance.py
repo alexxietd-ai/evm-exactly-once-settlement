@@ -224,9 +224,23 @@ order = list(range(N))
 rng.shuffle(order)
 dup_targets = [i for i in order if i not in wrong][:10] if MODE == "faults" else []
 pace = 1 / 12 if MODE == "faults" else 0.0
+# Kill-plan gate (faults mode). Hook kills only fire while there is work reaching their
+# crash point, so submissions must not run ahead of the kill plan: before the k-th
+# submission, wait until about k/(N - GATE_RESERVE) of the plan is done, so the plan
+# finishes with ~GATE_RESERVE first submissions (plus the duplicates) still to come.
+# Each wait is capped at GATE_MAX_WAIT so a pending kill that needs a new submission
+# still gets one; the gate can slow submission down but never stall it.
+GATE_RESERVE, GATE_MAX_WAIT = 15, 1.5
+gate_wait_s = 0.0
 with ThreadPoolExecutor(max_workers=6) as ex:
     futs = []
-    for i in order:
+    for k, i in enumerate(order):
+        if kill_plan:
+            needed = min(len(kill_plan), -(-k * len(kill_plan) // (N - GATE_RESERVE)))
+            g0 = time.time()
+            while len(kills) < needed and time.time() - g0 < GATE_MAX_WAIT:
+                time.sleep(0.02)
+            gate_wait_s += time.time() - g0
         if i in wrong:
             futs.append(ex.submit(post_until_final, i, results[i] + b"-wrong", "wrong"))
         else:
@@ -369,6 +383,7 @@ m = {
     "settle_span_s": settle_span,
     "throughput_jobs_per_s": round(len(st) / settle_span, 2) if settle_span else None,
     "submission_phase_s": round(t_submit1 - t_submit0, 2),
+    "submission_gate_wait_s": round(gate_wait_s, 2),
 }
 json.dump(m, open(os.path.join(OUT, "metrics.json"), "w"), indent=2)
 json.dump({"kills": kills, "starts": starts, "responses": responses}, open(os.path.join(OUT, "run_log.json"), "w"), indent=1)
