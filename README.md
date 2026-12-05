@@ -1,6 +1,6 @@
 # Exactly-once settlement of off-chain job results to an EVM escrow (reference build)
 
-A small reference build on public tools. Not client or production work.
+A small reference build on public tools and a local chain; not production code.
 
 ## Question
 Can off-chain job results be paid out through an EVM escrow contract exactly once (no double
@@ -21,6 +21,34 @@ and retries?
     chain.
 - `harness/`: fault-injection acceptance harness (Python, web3.py) against a local `anvil` node,
   plus a JSON-RPC fault proxy.
+
+## How it works
+Each job has one status in SQLite, and each part of the service moves it one step forward:
+
+| Status | Set by | Meaning |
+|---|---|---|
+| `funded` | indexer | the requester locked funds on-chain |
+| `verified` | API | a submitted result matched the committed hash |
+| `settling` | settler | release tx signed and its raw bytes + nonce saved, before broadcast |
+| `settled` / `refunded` | settler, indexer, startup reconcile | the chain confirms the outcome |
+
+Why a crash cannot cause a second payment or a lost one:
+- **Write-ahead settlement.** The signed transaction and its nonce are committed in one DB
+  transaction before the first broadcast. After a restart the service resends those exact bytes
+  (same hash, same nonce) instead of building a new transaction; the receipt decides the outcome.
+- **Retries stay below signing.** The RPC client retries only reads and resends of already-signed
+  bytes, so an ambiguous failure (request dropped after reaching the node) is safe to retry.
+- **Atomic indexing.** Event rows and the block cursor commit together, so a crash mid-batch
+  re-reads the batch rather than skipping it; inserts are idempotent.
+- **Idempotent API.** Resubmitting an accepted result returns `duplicate` and changes nothing.
+- **Every state has an owner.** Startup reconciles unfinished jobs against the chain; the settler
+  loop drives every `settling` row to a receipt before starting the next payment.
+- The contract's settle-once guard is a second layer. The service does not rely on it: across all
+  runs it sent exactly one settlement transaction per released job, none reverted.
+
+Fault hooks (`service/src/crash.rs`) let the harness SIGKILL the process at named points:
+before/after persisting the signed tx, after broadcast, after the receipt, after the API commit,
+and mid-batch in the indexer. SQLite runs in WAL mode with `synchronous=FULL`.
 
 ## Acceptance test (per run)
 100 jobs (95 correct results, 5 wrong results later refunded), 25 SIGKILLs of the service (18 at
@@ -81,10 +109,23 @@ python3 harness/run_acceptance.py clean /tmp/run_clean
 python3 harness/summarize.py
 ```
 
-## Not done (later, in a lab build)
-- Chain reorg handling.
-- Pipelined settlement (several transactions in flight).
-- k-of-n re-execution and other verification policies.
-- Postgres.
-- A testnet deployment.
-- Load testing beyond one local node.
+## Known limitations
+Tested on a local anvil node only. Before real value, these would need work:
+- **Fees:** fixed (50 gwei max fee, 200k gas). A stuck transaction is resent but never replaced;
+  production needs fee bumping with the same nonce, tracking every signed variant.
+- **Throughput:** one settlement transaction in flight at a time (no nonce gaps, but about one
+  payment per block on a real chain).
+- **Reorgs:** a receipt or indexed event is treated as final; no confirmation depth.
+- **Indexer:** one `eth_getLogs` call from the cursor to head (real providers cap the range);
+  malformed logs would panic while holding the DB lock.
+- **Retries:** a settlement that reverts for a permanent reason is re-signed indefinitely;
+  `settle_attempts` is recorded but not capped.
+- **Verification:** exact output-hash match only; it shows the result matches what the requester
+  committed to, not that the computation ran correctly. Re-execution, attestation or proof-based
+  policies are not implemented.
+- **Operations:** no API authentication (the payee is fixed at funding, so the API cannot redirect
+  funds), signing key from an environment variable, single SQLite connection behind a mutex,
+  no metrics or alerting, no testnet deployment.
+
+## License
+MIT; see `LICENSE`. `contracts/lib/forge-std` is vendored under its own MIT/Apache-2.0 licenses.
