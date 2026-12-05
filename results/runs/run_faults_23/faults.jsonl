@@ -1,0 +1,5 @@
+{"t": 1796355311.8401198, "method": "eth_sendRawTransaction", "nth": 3, "mode": "drop_before"}
+{"t": 1796355312.2714038, "method": "eth_sendRawTransaction", "nth": 11, "mode": "drop_after"}
+{"t": 1796355312.8288302, "method": "eth_sendRawTransaction", "nth": 19, "mode": "drop_after"}
+{"t": 1796355313.6556978, "method": "eth_getLogs", "nth": 20, "mode": "drop_before"}
+{"t": 1796355314.0866365, "method": "eth_getTransactionReceipt", "nth": 30, "mode": "http_502"}

@@ -1,0 +1,5 @@
+service/target/
+contracts/out/
+contracts/cache/
+data/
+__pycache__/

@@ -1,0 +1,18 @@
+[package]
+name = "settler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+alloy = { version = "2.7", default-features = false, features = ["std", "sol-types", "signers", "signer-local", "network", "consensus", "eips"] }
+reqwest = { version = "0.13", default-features = false, features = ["json"] }
+tokio = { version = "1", features = ["full"] }
+axum = "0.8"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+libc = "0.2"
+hex = "0.4"
