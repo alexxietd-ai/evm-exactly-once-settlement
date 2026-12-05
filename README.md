@@ -54,6 +54,7 @@ and mid-batch in the indexer. SQLite runs in WAL mode with `synchronous=FULL`.
 100 jobs (95 correct results, 5 wrong results later refunded), 25 SIGKILLs of the service (18 at
 six named crash points in the settle/API/indexer paths, 7 at random times), 10 duplicate
 submissions, 5 injected RPC faults (request dropped before or after reaching the node, HTTP 502).
+Submissions are paced (up to 12/s) so that every planned kill lands while work is still arriving.
 To pass, every run needs:
 - 0 double payouts
 - 0 unsettled jobs 60 s after the final restart
@@ -79,27 +80,18 @@ Measured 2026-12-05 on macOS (Intel x86_64), Foundry/anvil 1.10.1, seeds 7, 11, 
 Foundry: 4 unit + 2 invariant tests pass (256 runs × 16,384 calls per invariant).
 
 Informational, local anvil (instant blocks), one settlement transaction in flight at a time:
-- Fault runs, up to 12 submissions/s: submit → settled p50 0.05 s, p95 0.54 s (380 jobs pooled);
+- Fault runs, up to 12 submissions/s: submit → settled p50 0.04–0.08 s, p95 0.39–0.73 s per run;
   final restart → all settled 2.3–2.6 s.
 - Clean burst of 200 jobs: about 336 jobs/s, p95 0.21 s.
 
 Not measured: real network latency, gas markets or reorgs.
 
-### History of these numbers
-- The first runs (cloud workspace, 2026-12-04, in git history) gave the same correctness numbers;
-  timings differed (clean burst about 25 jobs/s, p95 7.4 s; not investigated).
-- Re-run on this Mac with that first harness, seed 7 ×3: every correctness check matched, but
-  only 21, 23 and 21 of 25 kills fired. Restarts were slower here, so the jobs ran out before
-  the last crash points were reached and the harness recorded those kills as not fired.
-- Harness fix: in fault mode each submission now waits (at most 1.5 s) for the kill plan to keep
-  pace, so the plan finishes while work is still arriving. The wait per run is reported as
-  `submission_gate_wait_s` (1.4–13.4 s above). The results above are from the fixed harness.
-  Details in `notes/LOG.md`.
-
 Numbers: `results/metrics.json`; per-run data: `results/runs/`; plots: `results/plots/`.
 
 ## Reproduce
 Needs Rust 1.94.1+ (alloy 2.7 minimum), Foundry (forge, anvil) and Python 3.10+ (`pip install -r harness/requirements.txt`).
+`anvil` must be on PATH (or set `ANVIL=/path/to/anvil`), and ports 8545 (anvil), 8546 (fault proxy)
+and 7070 (service API) must be free.
 ```bash
 (cd contracts && forge build && forge test)
 (cd service && cargo build --release)
