@@ -54,14 +54,25 @@ Informational, local anvil (instant blocks), one settlement transaction in fligh
 
 Not measured: real network latency, gas markets or reorgs.
 
+Re-run on macOS (Intel, 2026-12-05; seed 7, 3 runs, not copied into `results/`): every
+correctness check matched (0 double payouts, 95 released + 5 refunded, 10/10 duplicates
+rejected, 5/5 RPC faults, DB ↔ chain 100/100, 95 txs, 0 reverted), but only 21, 23 and 21 of
+the 25 planned kills fired. The missed kills were crash-point kills late in the plan: the work
+ran out before their crash point was reached, so the harness timed them out and recorded them
+as not fired. Restarts were slower on this machine; the harness does not yet guarantee every
+planned kill fires. Details in `notes/LOG.md`.
+
 Numbers: `results/metrics.json`; per-run data: `results/runs/`; plots: `results/plots/`.
 
 ## Reproduce
+Needs Rust 1.94.1+ (alloy 2.7 minimum), Foundry (forge, anvil) and Python 3.10+ (`pip install -r harness/requirements.txt`).
 ```bash
-(cd contracts && forge test && forge build)
+(cd contracts && forge build && forge test)
 (cd service && cargo build --release)
-python3 harness/run_acceptance.py faults /tmp/run_faults 7   # needs anvil on PATH or ANVIL=...
+python3 harness/run_acceptance.py faults /tmp/run_faults_7 7
 python3 harness/run_acceptance.py clean /tmp/run_clean
+# copy the run dirs into results/runs/, then:
+python3 harness/summarize.py
 ```
 
 ## Not done (later, in a lab build)
