@@ -1,43 +1,43 @@
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355274441, "verified_queued": 0, "t_harness": 1796355274.4411774}
-{"event": "crash_injected", "point": "settle_after_persist", "t_harness": 1796355275.680062}
-{"event": "ready", "inflight": 1, "reconcile_fixes": 0, "t_ms": 1796355275874, "verified_queued": 0, "t_harness": 1796355275.8741536}
-{"event": "crash_injected", "point": "settle_before_persist", "t_harness": 1796355276.049087}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355276259, "verified_queued": 2, "t_harness": 1796355276.2600887}
-{"event": "crash_injected", "point": "settle_after_receipt", "t_harness": 1796355276.2793825}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355276518, "verified_queued": 0, "t_harness": 1796355276.5184484}
-{"event": "crash_injected", "point": "settle_after_receipt", "t_harness": 1796355276.5998151}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355276800, "verified_queued": 5, "t_harness": 1796355276.8007772}
-{"event": "crash_injected", "point": "indexer_before_commit", "t_harness": 1796355276.9576442}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355277177, "verified_queued": 1, "t_harness": 1796355277.1773648}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355277627, "verified_queued": 0, "t_harness": 1796355277.6273472}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355278173, "verified_queued": 0, "t_harness": 1796355278.1743238}
-{"event": "crash_injected", "point": "settle_after_broadcast", "t_harness": 1796355278.2584653}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355278406, "verified_queued": 1, "t_harness": 1796355278.406612}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355278987, "verified_queued": 0, "t_harness": 1796355278.9875033}
-{"event": "crash_injected", "point": "settle_after_persist", "t_harness": 1796355279.0211456}
-{"event": "ready", "inflight": 1, "reconcile_fixes": 0, "t_ms": 1796355279202, "verified_queued": 1, "t_harness": 1796355279.2029536}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355279705, "verified_queued": 0, "t_harness": 1796355279.706493}
-{"event": "crash_injected", "point": "settle_before_persist", "t_harness": 1796355279.7502894}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355279913, "verified_queued": 1, "t_harness": 1796355279.9139988}
-{"event": "crash_injected", "point": "api_after_verify_commit", "t_harness": 1796355279.9239075}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355280060, "verified_queued": 1, "t_harness": 1796355280.060519}
-{"event": "crash_injected", "point": "api_after_verify_commit", "t_harness": 1796355280.0638297}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355280233, "verified_queued": 2, "t_harness": 1796355280.2341492}
-{"event": "crash_injected", "point": "indexer_before_commit", "t_harness": 1796355280.5443847}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355280690, "verified_queued": 0, "t_harness": 1796355280.6908011}
-{"event": "crash_injected", "point": "settle_before_persist", "t_harness": 1796355280.7250323}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355280854, "verified_queued": 1, "t_harness": 1796355280.855233}
-{"event": "crash_injected", "point": "settle_after_broadcast", "t_harness": 1796355280.899502}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355281034, "verified_queued": 2, "t_harness": 1796355281.034991}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355281371, "verified_queued": 0, "t_harness": 1796355281.3716156}
-{"event": "crash_injected", "point": "settle_after_receipt", "t_harness": 1796355281.4585228}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355281572, "verified_queued": 0, "t_harness": 1796355281.5725791}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355282492, "verified_queued": 0, "t_harness": 1796355282.4921823}
-{"event": "crash_injected", "point": "api_after_verify_commit", "t_harness": 1796355282.5149224}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355282606, "verified_queued": 1, "t_harness": 1796355282.6069548}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355283136, "verified_queued": 0, "t_harness": 1796355283.136344}
-{"event": "crash_injected", "point": "settle_after_persist", "t_harness": 1796355283.169863}
-{"event": "ready", "inflight": 1, "reconcile_fixes": 0, "t_ms": 1796355283262, "verified_queued": 0, "t_harness": 1796355283.2621105}
-{"event": "crash_injected", "point": "settle_after_broadcast", "t_harness": 1796355283.328451}
-{"event": "crash_injected", "point": "indexer_before_commit", "t_harness": 1796355283.3999166}
-{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796355283487, "verified_queued": 1, "t_harness": 1796355283.4873986}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433720504, "verified_queued": 0, "t_harness": 1796433720.504813}
+{"event": "crash_injected", "point": "settle_after_persist", "t_harness": 1796433725.919944}
+{"event": "ready", "inflight": 1, "reconcile_fixes": 0, "t_ms": 1796433726194, "verified_queued": 0, "t_harness": 1796433726.1947231}
+{"event": "crash_injected", "point": "settle_before_persist", "t_harness": 1796433727.6274629}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433727947, "verified_queued": 1, "t_harness": 1796433727.948032}
+{"event": "crash_injected", "point": "settle_after_receipt", "t_harness": 1796433729.376045}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433729653, "verified_queued": 0, "t_harness": 1796433729.653335}
+{"event": "crash_injected", "point": "settle_after_receipt", "t_harness": 1796433729.692296}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433729973, "verified_queued": 1, "t_harness": 1796433729.973512}
+{"event": "crash_injected", "point": "indexer_before_commit", "t_harness": 1796433730.1301591}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433730382, "verified_queued": 0, "t_harness": 1796433730.382771}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433730893, "verified_queued": 0, "t_harness": 1796433730.893461}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433731403, "verified_queued": 0, "t_harness": 1796433731.4033222}
+{"event": "crash_injected", "point": "settle_after_broadcast", "t_harness": 1796433731.4850922}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433731739, "verified_queued": 0, "t_harness": 1796433731.740061}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433732301, "verified_queued": 0, "t_harness": 1796433732.302123}
+{"event": "crash_injected", "point": "settle_after_persist", "t_harness": 1796433732.338377}
+{"event": "ready", "inflight": 1, "reconcile_fixes": 0, "t_ms": 1796433732595, "verified_queued": 1, "t_harness": 1796433732.595259}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433733093, "verified_queued": 0, "t_harness": 1796433733.0936809}
+{"event": "crash_injected", "point": "settle_before_persist", "t_harness": 1796433733.166315}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433733407, "verified_queued": 1, "t_harness": 1796433733.407729}
+{"event": "crash_injected", "point": "api_after_verify_commit", "t_harness": 1796433733.4146821}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433733645, "verified_queued": 1, "t_harness": 1796433733.646028}
+{"event": "crash_injected", "point": "api_after_verify_commit", "t_harness": 1796433733.663754}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433733889, "verified_queued": 1, "t_harness": 1796433733.889785}
+{"event": "crash_injected", "point": "indexer_before_commit", "t_harness": 1796433734.0476391}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433734276, "verified_queued": 0, "t_harness": 1796433734.277099}
+{"event": "crash_injected", "point": "settle_before_persist", "t_harness": 1796433734.3115342}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433734536, "verified_queued": 2, "t_harness": 1796433734.536414}
+{"event": "crash_injected", "point": "settle_after_broadcast", "t_harness": 1796433734.5481129}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433734787, "verified_queued": 1, "t_harness": 1796433734.787325}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433735131, "verified_queued": 0, "t_harness": 1796433735.131296}
+{"event": "crash_injected", "point": "settle_after_receipt", "t_harness": 1796433735.18064}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433735382, "verified_queued": 0, "t_harness": 1796433735.383504}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433736345, "verified_queued": 0, "t_harness": 1796433736.345644}
+{"event": "crash_injected", "point": "api_after_verify_commit", "t_harness": 1796433736.3518999}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433736651, "verified_queued": 1, "t_harness": 1796433736.6517591}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433737119, "verified_queued": 0, "t_harness": 1796433737.1192472}
+{"event": "crash_injected", "point": "settle_after_persist", "t_harness": 1796433737.1531892}
+{"event": "ready", "inflight": 1, "reconcile_fixes": 0, "t_ms": 1796433737361, "verified_queued": 0, "t_harness": 1796433737.362066}
+{"event": "crash_injected", "point": "settle_after_broadcast", "t_harness": 1796433737.42442}
+{"event": "crash_injected", "point": "indexer_before_commit", "t_harness": 1796433737.578639}
+{"event": "ready", "inflight": 0, "reconcile_fixes": 0, "t_ms": 1796433737777, "verified_queued": 4, "t_harness": 1796433737.7781389}

@@ -35,6 +35,8 @@ To pass, every run needs:
 - Foundry invariants green over 256 runs
 
 ## Result: PASS (4 seeds)
+Measured 2026-12-05 on macOS (Intel x86_64), Foundry/anvil 1.10.1, seeds 7, 11, 23, 42.
+
 | | per run | 4 runs |
 |---|---|---|
 | SIGKILLs delivered | 25/25 | 100 |
@@ -49,23 +51,22 @@ To pass, every run needs:
 Foundry: 4 unit + 2 invariant tests pass (256 runs × 16,384 calls per invariant).
 
 Informational, local anvil (instant blocks), one settlement transaction in flight at a time:
-- Fault runs paced at 12 submissions/s: submit → settled p50 0.08 s, p95 0.39 s.
-- Clean burst of 200 jobs: about 25 jobs/s, with latency dominated by queueing (p95 7.4 s).
+- Fault runs, up to 12 submissions/s: submit → settled p50 0.05 s, p95 0.54 s (380 jobs pooled);
+  final restart → all settled 2.3–2.6 s.
+- Clean burst of 200 jobs: about 336 jobs/s, p95 0.21 s.
 
 Not measured: real network latency, gas markets or reorgs.
 
-Re-run on macOS (Intel, 2026-12-05; seed 7, 3 runs, not copied into `results/`): every
-correctness check matched (0 double payouts, 95 released + 5 refunded, 10/10 duplicates
-rejected, 5/5 RPC faults, DB ↔ chain 100/100, 95 txs, 0 reverted), but only 21, 23 and 21 of
-the 25 planned kills fired. The missed kills were crash-point kills late in the plan: the work
-ran out before their crash point was reached, so the harness timed them out and recorded them
-as not fired. Restarts were slower on this machine.
-
-Harness fix (2026-12-05): in fault mode, submissions now wait (at most 1.5 s each) for the kill
-plan to keep pace, so it finishes while work is still arriving; fault runs therefore submit at
-*up to* 12/s. With the fix, on the same Mac, seeds 7/11/23/42 all passed with 25/25 kills
-fired and every other check as above (gate wait 1.4–13.4 s per run). The runs in `results/`
-predate the fix. Details in `notes/LOG.md`.
+### History of these numbers
+- The first runs (cloud workspace, 2026-12-04, in git history) gave the same correctness numbers;
+  timings differed (clean burst about 25 jobs/s, p95 7.4 s; not investigated).
+- Re-run on this Mac with that first harness, seed 7 ×3: every correctness check matched, but
+  only 21, 23 and 21 of 25 kills fired. Restarts were slower here, so the jobs ran out before
+  the last crash points were reached and the harness recorded those kills as not fired.
+- Harness fix: in fault mode each submission now waits (at most 1.5 s) for the kill plan to keep
+  pace, so the plan finishes while work is still arriving. The wait per run is reported as
+  `submission_gate_wait_s` (1.4–13.4 s above). The results above are from the fixed harness.
+  Details in `notes/LOG.md`.
 
 Numbers: `results/metrics.json`; per-run data: `results/runs/`; plots: `results/plots/`.
 

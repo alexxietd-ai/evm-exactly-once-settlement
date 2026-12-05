@@ -14,7 +14,7 @@
   "provider_balances_match_expected": true,
   "escrow_balance_after_wei": 0,
   "unsettled_correct_jobs_60s_after_final_restart": 0,
-  "seconds_final_restart_to_all_settled": 11.53,
+  "seconds_final_restart_to_all_settled": 8.41,
   "duplicate_submissions": 0,
   "duplicate_submissions_rejected_without_payout": 0,
   "first_submissions_needing_client_retry_after_crash": 0,
@@ -29,12 +29,13 @@
   "settlement_txs_sent": 200,
   "settlement_txs_reverted": 0,
   "latency_submit_to_settled_s": {
-    "p50": 3.667,
-    "p95": 7.38,
-    "max": 7.789,
+    "p50": 0.153,
+    "p95": 0.211,
+    "max": 0.222,
     "n": 200
   },
-  "settle_span_s": 8.014,
-  "throughput_jobs_per_s": 24.96,
-  "submission_phase_s": 0.23
+  "settle_span_s": 0.595,
+  "throughput_jobs_per_s": 336.13,
+  "submission_phase_s": 0.38,
+  "submission_gate_wait_s": 0.0
 }

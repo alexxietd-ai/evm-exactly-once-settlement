@@ -1,173 +1,331 @@
 {
-  "acceptance_test": {
-    "jobs": 100,
-    "crash_kills": 25,
-    "duplicates": 10,
-    "rpc_faults": 5,
-    "pass_criteria": {
-      "double_payouts": 0,
-      "unsettled_60s_after_final_restart": 0,
-      "duplicates_rejected": "10/10",
-      "rpc_faults_recovered": "5/5",
-      "db_chain_agreement": "100/100",
-      "forge_invariants": "green, 256 runs"
-    }
+  "seeds": [
+    7,
+    11,
+    23,
+    42
+  ],
+  "acceptance_result": {
+    "double_payouts_0": true,
+    "unsettled_0": true,
+    "duplicates_10_of_10": true,
+    "rpc_faults_5_of_5": true,
+    "db_chain_100_of_100": true,
+    "kills_25_of_25": true,
+    "PASS": true
   },
-  "primary_run_seed_7": {
-    "mode": "faults",
-    "seed": 7,
-    "jobs": 100,
-    "jobs_correct_result": 95,
-    "jobs_wrong_result": 5,
-    "kills_planned": 25,
-    "kills_fired": 25,
-    "kills_by_point": {
-      "settle_after_persist": {
-        "planned": 3,
-        "fired": 3
-      },
-      "settle_before_persist": {
-        "planned": 3,
-        "fired": 3
-      },
-      "settle_after_receipt": {
-        "planned": 3,
-        "fired": 3
-      },
-      "indexer_before_commit": {
-        "planned": 3,
-        "fired": 3
-      },
-      "external": {
-        "planned": 7,
-        "fired": 7
-      },
-      "settle_after_broadcast": {
-        "planned": 3,
-        "fired": 3
-      },
-      "api_after_verify_commit": {
-        "planned": 3,
-        "fired": 3
-      }
-    },
-    "service_starts": 26,
-    "double_payouts": 0,
-    "released_events": 95,
-    "refunded_events": 5,
-    "provider_balances_match_expected": true,
-    "escrow_balance_after_wei": 0,
-    "unsettled_correct_jobs_60s_after_final_restart": 0,
-    "seconds_final_restart_to_all_settled": 0.82,
-    "duplicate_submissions": 10,
-    "duplicate_submissions_rejected_without_payout": 10,
-    "first_submissions_needing_client_retry_after_crash": 45,
-    "first_submission_outcomes": {
-      "accepted": 92,
-      "duplicate": 3
-    },
-    "wrong_results_rejected": 5,
-    "rpc_faults_planned": 5,
-    "rpc_faults_injected": 5,
-    "rpc_faults_by_mode": {
-      "drop_before": 2,
-      "drop_after": 2,
-      "http_502": 1
-    },
-    "db_chain_agreement": "100/100",
-    "settlement_txs_sent": 95,
-    "settlement_txs_reverted": 0,
-    "latency_submit_to_settled_s": {
-      "p50": 0.094,
-      "p95": 0.318,
-      "max": 0.374,
-      "n": 95
-    },
-    "settle_span_s": 8.314,
-    "throughput_jobs_per_s": 11.43,
-    "submission_phase_s": 8.38
-  },
-  "replicate_runs": {
-    "7": {
-      "kills_planned": 25,
-      "kills_fired": 25,
-      "double_payouts": 0,
-      "released_events": 95,
-      "refunded_events": 5,
-      "provider_balances_match_expected": true,
-      "escrow_balance_after_wei": 0,
-      "unsettled_correct_jobs_60s_after_final_restart": 0,
-      "duplicate_submissions": 10,
-      "duplicate_submissions_rejected_without_payout": 10,
-      "wrong_results_rejected": 5,
-      "rpc_faults_injected": 5,
-      "db_chain_agreement": "100/100",
-      "settlement_txs_sent": 95,
-      "settlement_txs_reverted": 0
-    },
-    "11": {
-      "kills_planned": 25,
-      "kills_fired": 25,
-      "double_payouts": 0,
-      "released_events": 95,
-      "refunded_events": 5,
-      "provider_balances_match_expected": true,
-      "escrow_balance_after_wei": 0,
-      "unsettled_correct_jobs_60s_after_final_restart": 0,
-      "duplicate_submissions": 10,
-      "duplicate_submissions_rejected_without_payout": 10,
-      "wrong_results_rejected": 5,
-      "rpc_faults_injected": 5,
-      "db_chain_agreement": "100/100",
-      "settlement_txs_sent": 95,
-      "settlement_txs_reverted": 0
-    },
-    "23": {
-      "kills_planned": 25,
-      "kills_fired": 25,
-      "double_payouts": 0,
-      "released_events": 95,
-      "refunded_events": 5,
-      "provider_balances_match_expected": true,
-      "escrow_balance_after_wei": 0,
-      "unsettled_correct_jobs_60s_after_final_restart": 0,
-      "duplicate_submissions": 10,
-      "duplicate_submissions_rejected_without_payout": 10,
-      "wrong_results_rejected": 5,
-      "rpc_faults_injected": 5,
-      "db_chain_agreement": "100/100",
-      "settlement_txs_sent": 95,
-      "settlement_txs_reverted": 0
-    },
-    "42": {
-      "kills_planned": 25,
-      "kills_fired": 25,
-      "double_payouts": 0,
-      "released_events": 95,
-      "refunded_events": 5,
-      "provider_balances_match_expected": true,
-      "escrow_balance_after_wei": 0,
-      "unsettled_correct_jobs_60s_after_final_restart": 0,
-      "duplicate_submissions": 10,
-      "duplicate_submissions_rejected_without_payout": 10,
-      "wrong_results_rejected": 5,
-      "rpc_faults_injected": 5,
-      "db_chain_agreement": "100/100",
-      "settlement_txs_sent": 95,
-      "settlement_txs_reverted": 0
-    }
-  },
-  "totals_4_seeds": {
+  "totals": {
     "jobs": 400,
     "kills_fired": 100,
     "double_payouts": 0,
     "settlement_txs_sent": 380,
     "jobs_released": 380,
     "settlement_txs_reverted": 0,
-    "rpc_faults_injected": 20,
-    "all_db_chain_agree": true
+    "rpc_faults_injected": 20
   },
-  "clean_baseline_200_jobs": {
+  "runs": {
+    "7": {
+      "mode": "faults",
+      "seed": 7,
+      "jobs": 100,
+      "jobs_correct_result": 95,
+      "jobs_wrong_result": 5,
+      "kills_planned": 25,
+      "kills_fired": 25,
+      "kills_by_point": {
+        "settle_after_persist": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_before_persist": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_after_receipt": {
+          "planned": 3,
+          "fired": 3
+        },
+        "indexer_before_commit": {
+          "planned": 3,
+          "fired": 3
+        },
+        "external": {
+          "planned": 7,
+          "fired": 7
+        },
+        "settle_after_broadcast": {
+          "planned": 3,
+          "fired": 3
+        },
+        "api_after_verify_commit": {
+          "planned": 3,
+          "fired": 3
+        }
+      },
+      "service_starts": 26,
+      "double_payouts": 0,
+      "released_events": 95,
+      "refunded_events": 5,
+      "provider_balances_match_expected": true,
+      "escrow_balance_after_wei": 0,
+      "unsettled_correct_jobs_60s_after_final_restart": 0,
+      "seconds_final_restart_to_all_settled": 2.6,
+      "duplicate_submissions": 10,
+      "duplicate_submissions_rejected_without_payout": 10,
+      "first_submissions_needing_client_retry_after_crash": 63,
+      "first_submission_outcomes": {
+        "duplicate": 3,
+        "accepted": 92
+      },
+      "wrong_results_rejected": 5,
+      "rpc_faults_planned": 5,
+      "rpc_faults_injected": 5,
+      "rpc_faults_by_mode": {
+        "http_502": 1,
+        "drop_after": 2,
+        "drop_before": 2
+      },
+      "db_chain_agreement": "100/100",
+      "settlement_txs_sent": 95,
+      "settlement_txs_reverted": 0,
+      "latency_submit_to_settled_s": {
+        "p50": 0.036,
+        "p95": 0.394,
+        "max": 0.426,
+        "n": 95
+      },
+      "settle_span_s": 16.547,
+      "throughput_jobs_per_s": 5.74,
+      "submission_phase_s": 16.64,
+      "submission_gate_wait_s": 8.04
+    },
+    "11": {
+      "mode": "faults",
+      "seed": 11,
+      "jobs": 100,
+      "jobs_correct_result": 95,
+      "jobs_wrong_result": 5,
+      "kills_planned": 25,
+      "kills_fired": 25,
+      "kills_by_point": {
+        "external": {
+          "planned": 7,
+          "fired": 7
+        },
+        "settle_after_persist": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_after_receipt": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_before_persist": {
+          "planned": 3,
+          "fired": 3
+        },
+        "indexer_before_commit": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_after_broadcast": {
+          "planned": 3,
+          "fired": 3
+        },
+        "api_after_verify_commit": {
+          "planned": 3,
+          "fired": 3
+        }
+      },
+      "service_starts": 26,
+      "double_payouts": 0,
+      "released_events": 95,
+      "refunded_events": 5,
+      "provider_balances_match_expected": true,
+      "escrow_balance_after_wei": 0,
+      "unsettled_correct_jobs_60s_after_final_restart": 0,
+      "seconds_final_restart_to_all_settled": 2.26,
+      "duplicate_submissions": 10,
+      "duplicate_submissions_rejected_without_payout": 10,
+      "first_submissions_needing_client_retry_after_crash": 56,
+      "first_submission_outcomes": {
+        "duplicate": 1,
+        "accepted": 94
+      },
+      "wrong_results_rejected": 5,
+      "rpc_faults_planned": 5,
+      "rpc_faults_injected": 5,
+      "rpc_faults_by_mode": {
+        "drop_before": 2,
+        "drop_after": 2,
+        "http_502": 1
+      },
+      "db_chain_agreement": "100/100",
+      "settlement_txs_sent": 95,
+      "settlement_txs_reverted": 0,
+      "latency_submit_to_settled_s": {
+        "p50": 0.037,
+        "p95": 0.48,
+        "max": 0.76,
+        "n": 95
+      },
+      "settle_span_s": 9.986,
+      "throughput_jobs_per_s": 9.51,
+      "submission_phase_s": 10.08,
+      "submission_gate_wait_s": 1.44
+    },
+    "23": {
+      "mode": "faults",
+      "seed": 23,
+      "jobs": 100,
+      "jobs_correct_result": 95,
+      "jobs_wrong_result": 5,
+      "kills_planned": 25,
+      "kills_fired": 25,
+      "kills_by_point": {
+        "indexer_before_commit": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_after_receipt": {
+          "planned": 3,
+          "fired": 3
+        },
+        "api_after_verify_commit": {
+          "planned": 3,
+          "fired": 3
+        },
+        "external": {
+          "planned": 7,
+          "fired": 7
+        },
+        "settle_before_persist": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_after_persist": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_after_broadcast": {
+          "planned": 3,
+          "fired": 3
+        }
+      },
+      "service_starts": 26,
+      "double_payouts": 0,
+      "released_events": 95,
+      "refunded_events": 5,
+      "provider_balances_match_expected": true,
+      "escrow_balance_after_wei": 0,
+      "unsettled_correct_jobs_60s_after_final_restart": 0,
+      "seconds_final_restart_to_all_settled": 2.42,
+      "duplicate_submissions": 10,
+      "duplicate_submissions_rejected_without_payout": 10,
+      "first_submissions_needing_client_retry_after_crash": 62,
+      "first_submission_outcomes": {
+        "accepted": 92,
+        "duplicate": 3
+      },
+      "wrong_results_rejected": 5,
+      "rpc_faults_planned": 5,
+      "rpc_faults_injected": 5,
+      "rpc_faults_by_mode": {
+        "drop_after": 2,
+        "drop_before": 2,
+        "http_502": 1
+      },
+      "db_chain_agreement": "100/100",
+      "settlement_txs_sent": 95,
+      "settlement_txs_reverted": 0,
+      "latency_submit_to_settled_s": {
+        "p50": 0.055,
+        "p95": 0.729,
+        "max": 0.842,
+        "n": 95
+      },
+      "settle_span_s": 15.281,
+      "throughput_jobs_per_s": 6.22,
+      "submission_phase_s": 15.36,
+      "submission_gate_wait_s": 6.72
+    },
+    "42": {
+      "mode": "faults",
+      "seed": 42,
+      "jobs": 100,
+      "jobs_correct_result": 95,
+      "jobs_wrong_result": 5,
+      "kills_planned": 25,
+      "kills_fired": 25,
+      "kills_by_point": {
+        "settle_after_broadcast": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_before_persist": {
+          "planned": 3,
+          "fired": 3
+        },
+        "external": {
+          "planned": 7,
+          "fired": 7
+        },
+        "settle_after_receipt": {
+          "planned": 3,
+          "fired": 3
+        },
+        "settle_after_persist": {
+          "planned": 3,
+          "fired": 3
+        },
+        "api_after_verify_commit": {
+          "planned": 3,
+          "fired": 3
+        },
+        "indexer_before_commit": {
+          "planned": 3,
+          "fired": 3
+        }
+      },
+      "service_starts": 26,
+      "double_payouts": 0,
+      "released_events": 95,
+      "refunded_events": 5,
+      "provider_balances_match_expected": true,
+      "escrow_balance_after_wei": 0,
+      "unsettled_correct_jobs_60s_after_final_restart": 0,
+      "seconds_final_restart_to_all_settled": 2.44,
+      "duplicate_submissions": 10,
+      "duplicate_submissions_rejected_without_payout": 10,
+      "first_submissions_needing_client_retry_after_crash": 61,
+      "first_submission_outcomes": {
+        "duplicate": 2,
+        "accepted": 93
+      },
+      "wrong_results_rejected": 5,
+      "rpc_faults_planned": 5,
+      "rpc_faults_injected": 5,
+      "rpc_faults_by_mode": {
+        "drop_after": 2,
+        "http_502": 1,
+        "drop_before": 2
+      },
+      "db_chain_agreement": "100/100",
+      "settlement_txs_sent": 95,
+      "settlement_txs_reverted": 0,
+      "latency_submit_to_settled_s": {
+        "p50": 0.077,
+        "p95": 0.644,
+        "max": 0.661,
+        "n": 95
+      },
+      "settle_span_s": 21.929,
+      "throughput_jobs_per_s": 4.33,
+      "submission_phase_s": 22.02,
+      "submission_gate_wait_s": 13.4
+    }
+  },
+  "clean_baseline": {
     "mode": "clean",
     "seed": 7,
     "jobs": 200,
@@ -183,7 +341,7 @@
     "provider_balances_match_expected": true,
     "escrow_balance_after_wei": 0,
     "unsettled_correct_jobs_60s_after_final_restart": 0,
-    "seconds_final_restart_to_all_settled": 11.53,
+    "seconds_final_restart_to_all_settled": 8.41,
     "duplicate_submissions": 0,
     "duplicate_submissions_rejected_without_payout": 0,
     "first_submissions_needing_client_retry_after_crash": 0,
@@ -198,30 +356,14 @@
     "settlement_txs_sent": 200,
     "settlement_txs_reverted": 0,
     "latency_submit_to_settled_s": {
-      "p50": 3.667,
-      "p95": 7.38,
-      "max": 7.789,
+      "p50": 0.153,
+      "p95": 0.211,
+      "max": 0.222,
       "n": 200
     },
-    "settle_span_s": 8.014,
-    "throughput_jobs_per_s": 24.96,
-    "submission_phase_s": 0.23
-  },
-  "forge": {
-    "unit_tests": 4,
-    "invariant_tests": 2,
-    "invariant_runs": 256,
-    "invariant_calls_per_test": 16384,
-    "result": "6/6 passed"
-  },
-  "acceptance_result": {
-    "double_payouts_0": true,
-    "unsettled_0": true,
-    "duplicates_10_of_10": true,
-    "rpc_faults_5_of_5": true,
-    "db_chain_100_of_100": true,
-    "kills_25_of_25": true,
-    "forge_invariants_green": true,
-    "PASS": true
+    "settle_span_s": 0.595,
+    "throughput_jobs_per_s": 336.13,
+    "submission_phase_s": 0.38,
+    "submission_gate_wait_s": 0.0
   }
 }

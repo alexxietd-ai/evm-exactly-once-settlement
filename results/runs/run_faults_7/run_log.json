@@ -1,151 +1,151 @@
 {
  "kills": [
   {
-   "t": 1796355275.6948133,
+   "t": 1796433725.9342809,
    "plan": "settle_after_persist",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355276.0688417,
+   "t": 1796433727.639234,
    "plan": "settle_before_persist",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355276.282464,
+   "t": 1796433729.381736,
    "plan": "settle_after_receipt",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355276.616338,
+   "t": 1796433729.713284,
    "plan": "settle_after_receipt",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355276.970156,
+   "t": 1796433730.133612,
    "plan": "indexer_before_commit",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355277.4716055,
+   "t": 1796433730.647771,
    "plan": "external",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355277.9697998,
+   "t": 1796433731.157444,
    "plan": "external",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355278.2639375,
+   "t": 1796433731.4981499,
    "plan": "settle_after_broadcast",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355278.8282688,
+   "t": 1796433732.07318,
    "plan": "external",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355279.0414927,
+   "t": 1796433732.355592,
    "plan": "settle_after_persist",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355279.5444183,
+   "t": 1796433732.872463,
    "plan": "external",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355279.7574372,
+   "t": 1796433733.1802251,
    "plan": "settle_before_persist",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355279.9312842,
+   "t": 1796433733.423904,
    "plan": "api_after_verify_commit",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355280.0833025,
+   "t": 1796433733.6655161,
    "plan": "api_after_verify_commit",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355280.55925,
+   "t": 1796433734.0665338,
    "plan": "indexer_before_commit",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355280.7317317,
+   "t": 1796433734.3285198,
    "plan": "settle_before_persist",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355280.9043431,
+   "t": 1796433734.570013,
    "plan": "settle_after_broadcast",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355281.2507052,
+   "t": 1796433734.926477,
    "plan": "external",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355281.4639096,
+   "t": 1796433735.1835399,
    "plan": "settle_after_receipt",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355282.4048612,
+   "t": 1796433736.1359308,
    "plan": "external",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355282.5177794,
+   "t": 1796433736.3730712,
    "plan": "api_after_verify_commit",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355283.0505888,
+   "t": 1796433736.9228249,
    "plan": "external",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355283.1828299,
+   "t": 1796433737.158389,
    "plan": "settle_after_persist",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355283.3355393,
+   "t": 1796433737.431807,
    "plan": "settle_after_broadcast",
    "fired": true,
    "rc": -9
   },
   {
-   "t": 1796355283.4072263,
+   "t": 1796433737.5871098,
    "plan": "indexer_before_commit",
    "fired": true,
    "rc": -9
@@ -153,107 +153,107 @@
  ],
  "starts": [
   {
-   "t": 1796355274.4021044,
+   "t": 1796433720.367431,
    "plan": "settle_after_persist"
   },
   {
-   "t": 1796355275.7460413,
+   "t": 1796433725.9952471,
    "plan": "settle_before_persist"
   },
   {
-   "t": 1796355276.1204984,
+   "t": 1796433727.698946,
    "plan": "settle_after_receipt"
   },
   {
-   "t": 1796355276.3337617,
+   "t": 1796433729.443507,
    "plan": "settle_after_receipt"
   },
   {
-   "t": 1796355276.6674948,
+   "t": 1796433729.774487,
    "plan": "indexer_before_commit"
   },
   {
-   "t": 1796355277.0217988,
+   "t": 1796433730.1949792,
    "plan": "external"
   },
   {
-   "t": 1796355277.5231636,
+   "t": 1796433730.7081668,
    "plan": "external"
   },
   {
-   "t": 1796355278.0213675,
+   "t": 1796433731.2186902,
    "plan": "settle_after_broadcast"
   },
   {
-   "t": 1796355278.3163111,
+   "t": 1796433731.559652,
    "plan": "external"
   },
   {
-   "t": 1796355278.8793118,
+   "t": 1796433732.131319,
    "plan": "settle_after_persist"
   },
   {
-   "t": 1796355279.0927737,
+   "t": 1796433732.4178822,
    "plan": "external"
   },
   {
-   "t": 1796355279.595881,
+   "t": 1796433732.930783,
    "plan": "settle_before_persist"
   },
   {
-   "t": 1796355279.8093512,
+   "t": 1796433733.243047,
    "plan": "api_after_verify_commit"
   },
   {
-   "t": 1796355279.982521,
+   "t": 1796433733.48511,
    "plan": "api_after_verify_commit"
   },
   {
-   "t": 1796355280.134919,
+   "t": 1796433733.7308002,
    "plan": "indexer_before_commit"
   },
   {
-   "t": 1796355280.610575,
+   "t": 1796433734.1249652,
    "plan": "settle_before_persist"
   },
   {
-   "t": 1796355280.783254,
+   "t": 1796433734.388253,
    "plan": "settle_after_broadcast"
   },
   {
-   "t": 1796355280.9557734,
+   "t": 1796433734.627927,
    "plan": "external"
   },
   {
-   "t": 1796355281.3020904,
+   "t": 1796433734.983225,
    "plan": "settle_after_receipt"
   },
   {
-   "t": 1796355281.5153422,
+   "t": 1796433735.2409952,
    "plan": "external"
   },
   {
-   "t": 1796355282.4570322,
+   "t": 1796433736.19237,
    "plan": "api_after_verify_commit"
   },
   {
-   "t": 1796355282.5691957,
+   "t": 1796433736.4357572,
    "plan": "external"
   },
   {
-   "t": 1796355283.1020179,
+   "t": 1796433736.980646,
    "plan": "settle_after_persist"
   },
   {
-   "t": 1796355283.2345686,
+   "t": 1796433737.219647,
    "plan": "settle_after_broadcast"
   },
   {
-   "t": 1796355283.3868866,
+   "t": 1796433737.493212,
    "plan": "indexer_before_commit"
   },
   {
-   "t": 1796355283.458393,
+   "t": 1796433737.650131,
    "plan": null
   }
  ],
@@ -264,7 +264,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355275.497564
+   "t": 1796433722.722571
   },
   {
    "i": 20,
@@ -272,7 +272,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355275.5758142
+   "t": 1796433724.308649
   },
   {
    "i": 59,
@@ -280,119 +280,111 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355275.6592076
-  },
-  {
-   "i": 55,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 1,
-   "t": 1796355275.8780253
+   "t": 1796433725.91417
   },
   {
    "i": 14,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 3,
-   "t": 1796355275.8960578
+   "conn_errors": 4,
+   "t": 1796433726.222116
+  },
+  {
+   "i": 55,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 0,
+   "t": 1796433727.598609
   },
   {
    "i": 23,
    "kind": "wrong",
    "code": 422,
    "outcome": "rejected",
-   "conn_errors": 0,
-   "t": 1796355275.9106522
+   "conn_errors": 5,
+   "t": 1796433727.956835
   },
   {
    "i": 69,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355275.9946504
-  },
-  {
-   "i": 75,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 2,
-   "t": 1796355276.266938
+   "conn_errors": 4,
+   "t": 1796433727.9888508
   },
   {
    "i": 48,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 9,
-   "t": 1796355276.5635755
+   "conn_errors": 0,
+   "t": 1796433729.35956
+  },
+  {
+   "i": 75,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 4,
+   "t": 1796433729.6697862
   },
   {
    "i": 33,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 4,
-   "t": 1796355276.5649993
-  },
-  {
-   "i": 6,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
    "conn_errors": 1,
-   "t": 1796355276.5665116
-  },
-  {
-   "i": 47,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 6,
-   "t": 1796355276.5668693
+   "t": 1796433729.6701481
   },
   {
    "i": 16,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 3,
-   "t": 1796355276.5678792
+   "conn_errors": 5,
+   "t": 1796433729.994432
   },
   {
    "i": 95,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355276.5820103
+   "conn_errors": 2,
+   "t": 1796433730.002485
   },
   {
-   "i": 82,
+   "i": 47,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 3,
-   "t": 1796355276.8213158
+   "conn_errors": 9,
+   "t": 1796433730.022593
+  },
+  {
+   "i": 6,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 4,
+   "t": 1796433730.0275
   },
   {
    "i": 37,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355276.8323302
+   "conn_errors": 1,
+   "t": 1796433730.387491
   },
   {
    "i": 78,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 2,
-   "t": 1796355276.8508482
+   "conn_errors": 3,
+   "t": 1796433730.4132469
   },
   {
    "i": 94,
@@ -400,79 +392,79 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355276.9160302
+   "t": 1796433730.415606
+  },
+  {
+   "i": 82,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 5,
+   "t": 1796433730.432265
   },
   {
    "i": 0,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 2,
-   "t": 1796355277.1866033
+   "conn_errors": 3,
+   "t": 1796433730.912519
   },
   {
    "i": 61,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 4,
-   "t": 1796355277.2073247
+   "conn_errors": 5,
+   "t": 1796433730.9381142
   },
   {
    "i": 89,
    "kind": "wrong",
    "code": 422,
    "outcome": "rejected",
-   "conn_errors": 1,
-   "t": 1796355277.2178967
-  },
-  {
-   "i": 30,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355277.2504575
+   "conn_errors": 2,
+   "t": 1796433730.938459
   },
   {
    "i": 68,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355277.3375232
+   "conn_errors": 3,
+   "t": 1796433731.422079
   },
   {
    "i": 32,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355277.4180863
+   "conn_errors": 2,
+   "t": 1796433731.4528818
   },
   {
-   "i": 2,
+   "i": 30,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 1,
-   "t": 1796355277.6357722
-  },
-  {
-   "i": 41,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 3,
-   "t": 1796355277.6542408
+   "conn_errors": 5,
+   "t": 1796433731.454256
   },
   {
    "i": 4,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355277.6673777
+   "conn_errors": 1,
+   "t": 1796433731.744444
+  },
+  {
+   "i": 2,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 3,
+   "t": 1796433731.7642171
   },
   {
    "i": 51,
@@ -480,151 +472,119 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355277.7523444
+   "t": 1796433731.774584
+  },
+  {
+   "i": 41,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 5,
+   "t": 1796433731.7844539
   },
   {
    "i": 12,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355277.8361182
-  },
-  {
-   "i": 52,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355277.9191117
-  },
-  {
-   "i": 54,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 2,
-   "t": 1796355278.188421
+   "conn_errors": 4,
+   "t": 1796433732.306319
   },
   {
    "i": 84,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 4,
-   "t": 1796355278.208101
+   "conn_errors": 1,
+   "t": 1796433732.316857
   },
   {
    "i": 26,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 1,
-   "t": 1796355278.2200787
+   "conn_errors": 3,
+   "t": 1796433732.6226041
   },
   {
-   "i": 90,
+   "i": 52,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355278.2547774
-  },
-  {
-   "i": 46,
-   "kind": "wrong",
-   "code": 422,
-   "outcome": "rejected",
-   "conn_errors": 0,
-   "t": 1796355278.4199238
+   "conn_errors": 8,
+   "t": 1796433732.622984
   },
   {
    "i": 27,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 2,
-   "t": 1796355278.4411373
+   "conn_errors": 0,
+   "t": 1796433732.6233568
   },
   {
-   "i": 17,
+   "i": 54,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355278.5054932
+   "conn_errors": 5,
+   "t": 1796433732.636483
+  },
+  {
+   "i": 90,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 2,
+   "t": 1796433732.6473868
+  },
+  {
+   "i": 46,
+   "kind": "wrong",
+   "code": 422,
+   "outcome": "rejected",
+   "conn_errors": 4,
+   "t": 1796433733.104962
   },
   {
    "i": 35,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355278.5878496
+   "conn_errors": 1,
+   "t": 1796433733.118669
   },
   {
-   "i": 74,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355278.6722317
-  },
-  {
-   "i": 28,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355278.7551584
-  },
-  {
-   "i": 80,
+   "i": 17,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 3,
-   "t": 1796355278.9917207
-  },
-  {
-   "i": 50,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355279.0055544
-  },
-  {
-   "i": 25,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 1,
-   "t": 1796355279.223599
-  },
-  {
-   "i": 79,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 6,
-   "t": 1796355279.2292683
+   "t": 1796433733.139474
   },
   {
    "i": 76,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 3,
-   "t": 1796355279.2427502
+   "conn_errors": 5,
+   "t": 1796433733.899269
   },
   {
-   "i": 87,
+   "i": 79,
+   "kind": "first",
+   "code": 200,
+   "outcome": "duplicate",
+   "conn_errors": 8,
+   "t": 1796433733.899749
+  },
+  {
+   "i": 28,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355279.2557695
+   "conn_errors": 11,
+   "t": 1796433733.900523
   },
   {
    "i": 66,
@@ -632,7 +592,47 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355279.340723
+   "t": 1796433733.904036
+  },
+  {
+   "i": 25,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 0,
+   "t": 1796433733.904453
+  },
+  {
+   "i": 87,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 0,
+   "t": 1796433733.9048681
+  },
+  {
+   "i": 80,
+   "kind": "first",
+   "code": 200,
+   "outcome": "duplicate",
+   "conn_errors": 10,
+   "t": 1796433733.916702
+  },
+  {
+   "i": 74,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 13,
+   "t": 1796433733.917096
+  },
+  {
+   "i": 50,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 7,
+   "t": 1796433733.9174159
   },
   {
    "i": 81,
@@ -640,15 +640,15 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355279.4269893
+   "t": 1796433733.966995
   },
   {
    "i": 13,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355279.5071852
+   "conn_errors": 4,
+   "t": 1796433734.29682
   },
   {
    "i": 98,
@@ -656,15 +656,55 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 1,
-   "t": 1796355279.7269638
+   "t": 1796433734.3043892
   },
   {
    "i": 3,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 3,
-   "t": 1796355279.7454052
+   "conn_errors": 7,
+   "t": 1796433734.546974
+  },
+  {
+   "i": 64,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 7,
+   "t": 1796433734.793431
+  },
+  {
+   "i": 72,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 4,
+   "t": 1796433734.8036952
+  },
+  {
+   "i": 1,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 1,
+   "t": 1796433734.816768
+  },
+  {
+   "i": 97,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 6,
+   "t": 1796433734.833272
+  },
+  {
+   "i": 86,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 9,
+   "t": 1796433734.837188
   },
   {
    "i": 29,
@@ -672,15 +712,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 3,
-   "t": 1796355280.2453022
-  },
-  {
-   "i": 64,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 8,
-   "t": 1796355280.2497094
+   "t": 1796433734.837591
   },
   {
    "i": 22,
@@ -688,135 +720,87 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355280.2592998
-  },
-  {
-   "i": 72,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 5,
-   "t": 1796355280.262334
-  },
-  {
-   "i": 86,
-   "kind": "first",
-   "code": 200,
-   "outcome": "duplicate",
-   "conn_errors": 10,
-   "t": 1796355280.27031
-  },
-  {
-   "i": 1,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 2,
-   "t": 1796355280.2783961
-  },
-  {
-   "i": 97,
-   "kind": "first",
-   "code": 200,
-   "outcome": "duplicate",
-   "conn_errors": 7,
-   "t": 1796355280.2834215
-  },
-  {
-   "i": 42,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355280.344186
+   "t": 1796433734.848135
   },
   {
    "i": 56,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355280.428577
+   "conn_errors": 2,
+   "t": 1796433735.137275
+  },
+  {
+   "i": 42,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 4,
+   "t": 1796433735.1530728
   },
   {
    "i": 24,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355280.5112464
-  },
-  {
-   "i": 45,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 2,
-   "t": 1796355280.6973436
-  },
-  {
-   "i": 91,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 2,
-   "t": 1796355280.8652055
+   "conn_errors": 1,
+   "t": 1796433735.159935
   },
   {
    "i": 18,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
+   "conn_errors": 2,
+   "t": 1796433735.3880389
+  },
+  {
+   "i": 45,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
    "conn_errors": 4,
-   "t": 1796355280.8813968
+   "t": 1796433735.411434
+  },
+  {
+   "i": 91,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 1,
+   "t": 1796433735.417078
   },
   {
    "i": 39,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 1,
-   "t": 1796355280.8962688
-  },
-  {
-   "i": 70,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 1,
-   "t": 1796355281.063353
+   "conn_errors": 0,
+   "t": 1796433735.4492748
   },
   {
    "i": 7,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 3,
-   "t": 1796355281.0816529
-  },
-  {
-   "i": 60,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355281.0949254
-  },
-  {
-   "i": 34,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355281.180041
+   "conn_errors": 9,
+   "t": 1796433736.69814
   },
   {
    "i": 8,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 1,
-   "t": 1796355281.3974092
+   "conn_errors": 2,
+   "t": 1796433736.69952
+  },
+  {
+   "i": 60,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 6,
+   "t": 1796433736.700589
   },
   {
    "i": 11,
@@ -824,7 +808,23 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 3,
-   "t": 1796355281.4178855
+   "t": 1796433736.703815
+  },
+  {
+   "i": 70,
+   "kind": "first",
+   "code": 200,
+   "outcome": "duplicate",
+   "conn_errors": 8,
+   "t": 1796433736.705794
+  },
+  {
+   "i": 34,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 5,
+   "t": 1796433736.7062778
   },
   {
    "i": 58,
@@ -832,47 +832,15 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355281.4293203
+   "t": 1796433736.7068741
   },
   {
    "i": 44,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355281.5983183
-  },
-  {
-   "i": 93,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
    "conn_errors": 2,
-   "t": 1796355281.6152017
-  },
-  {
-   "i": 83,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355281.6809287
-  },
-  {
-   "i": 40,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355281.7648206
-  },
-  {
-   "i": 96,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355281.847303
+   "t": 1796433737.136569
   },
   {
    "i": 71,
@@ -880,39 +848,47 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355281.9308817
+   "t": 1796433737.366509
   },
   {
-   "i": 88,
+   "i": 96,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355282.0148337
+   "conn_errors": 2,
+   "t": 1796433737.396805
   },
   {
-   "i": 5,
+   "i": 93,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355282.0978706
+   "conn_errors": 8,
+   "t": 1796433737.397362
+  },
+  {
+   "i": 83,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 5,
+   "t": 1796433737.3977332
+  },
+  {
+   "i": 40,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 4,
+   "t": 1796433737.411371
   },
   {
    "i": 85,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355282.181997
-  },
-  {
-   "i": 62,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 0,
-   "t": 1796355282.265634
+   "conn_errors": 3,
+   "t": 1796433737.782798
   },
   {
    "i": 19,
@@ -920,31 +896,55 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355282.349449
+   "t": 1796433737.786387
   },
   {
-   "i": 21,
+   "i": 62,
    "kind": "first",
-   "code": 200,
-   "outcome": "duplicate",
+   "code": 202,
+   "outcome": "accepted",
    "conn_errors": 2,
-   "t": 1796355282.6195657
+   "t": 1796433737.806985
+  },
+  {
+   "i": 5,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 5,
+   "t": 1796433737.815092
+  },
+  {
+   "i": 88,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 7,
+   "t": 1796433737.8323479
   },
   {
    "i": 92,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 4,
-   "t": 1796355282.637795
+   "conn_errors": 0,
+   "t": 1796433737.872706
+  },
+  {
+   "i": 21,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 0,
+   "t": 1796433737.9565802
   },
   {
    "i": 53,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 1,
-   "t": 1796355282.6495795
+   "conn_errors": 0,
+   "t": 1796433738.046358
   },
   {
    "i": 65,
@@ -952,7 +952,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355282.682115
+   "t": 1796433738.130778
   },
   {
    "i": 15,
@@ -960,7 +960,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355282.7691243
+   "t": 1796433738.220277
   },
   {
    "i": 9,
@@ -968,7 +968,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355282.8498797
+   "t": 1796433738.3036218
   },
   {
    "i": 77,
@@ -976,7 +976,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355282.9332635
+   "t": 1796433738.3877718
   },
   {
    "i": 36,
@@ -984,15 +984,23 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355283.0169685
+   "t": 1796433738.474535
   },
   {
    "i": 57,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 1,
-   "t": 1796355283.1513505
+   "conn_errors": 0,
+   "t": 1796433738.5603561
+  },
+  {
+   "i": 43,
+   "kind": "first",
+   "code": 202,
+   "outcome": "accepted",
+   "conn_errors": 0,
+   "t": 1796433738.649535
   },
   {
    "i": 63,
@@ -1000,23 +1008,23 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355283.2696974
-  },
-  {
-   "i": 43,
-   "kind": "first",
-   "code": 202,
-   "outcome": "accepted",
-   "conn_errors": 2,
-   "t": 1796355283.2859063
+   "t": 1796433738.732491
   },
   {
    "i": 67,
    "kind": "first",
    "code": 202,
    "outcome": "accepted",
-   "conn_errors": 3,
-   "t": 1796355283.5056424
+   "conn_errors": 0,
+   "t": 1796433738.8222451
+  },
+  {
+   "i": 38,
+   "kind": "wrong",
+   "code": 422,
+   "outcome": "rejected",
+   "conn_errors": 0,
+   "t": 1796433738.90873
   },
   {
    "i": 73,
@@ -1024,15 +1032,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355283.5194569
-  },
-  {
-   "i": 38,
-   "kind": "wrong",
-   "code": 422,
-   "outcome": "rejected",
-   "conn_errors": 2,
-   "t": 1796355283.538567
+   "t": 1796433738.998864
   },
   {
    "i": 10,
@@ -1040,7 +1040,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355283.603316
+   "t": 1796433739.085954
   },
   {
    "i": 31,
@@ -1048,7 +1048,7 @@
    "code": 422,
    "outcome": "rejected",
    "conn_errors": 0,
-   "t": 1796355283.6869307
+   "t": 1796433739.170781
   },
   {
    "i": 99,
@@ -1056,47 +1056,7 @@
    "code": 202,
    "outcome": "accepted",
    "conn_errors": 0,
-   "t": 1796355283.770859
-  },
-  {
-   "i": 14,
-   "kind": "duplicate",
-   "code": 200,
-   "outcome": "duplicate",
-   "conn_errors": 0,
-   "t": 1796355283.857126
-  },
-  {
-   "i": 59,
-   "kind": "duplicate",
-   "code": 200,
-   "outcome": "duplicate",
-   "conn_errors": 0,
-   "t": 1796355283.8587928
-  },
-  {
-   "i": 69,
-   "kind": "duplicate",
-   "code": 200,
-   "outcome": "duplicate",
-   "conn_errors": 0,
-   "t": 1796355283.8600612
-  },
-  {
-   "i": 55,
-   "kind": "duplicate",
-   "code": 200,
-   "outcome": "duplicate",
-   "conn_errors": 0,
-   "t": 1796355283.8615801
-  },
-  {
-   "i": 49,
-   "kind": "duplicate",
-   "code": 200,
-   "outcome": "duplicate",
-   "conn_errors": 0,
-   "t": 1796355283.8633292
+   "t": 1796433739.2580428
   },
   {
    "i": 20,
@@ -1104,15 +1064,47 @@
    "code": 200,
    "outcome": "duplicate",
    "conn_errors": 0,
-   "t": 1796355283.863615
+   "t": 1796433739.348184
   },
   {
-   "i": 75,
+   "i": 49,
    "kind": "duplicate",
    "code": 200,
    "outcome": "duplicate",
    "conn_errors": 0,
-   "t": 1796355283.8647964
+   "t": 1796433739.3494022
+  },
+  {
+   "i": 14,
+   "kind": "duplicate",
+   "code": 200,
+   "outcome": "duplicate",
+   "conn_errors": 0,
+   "t": 1796433739.3516438
+  },
+  {
+   "i": 59,
+   "kind": "duplicate",
+   "code": 200,
+   "outcome": "duplicate",
+   "conn_errors": 0,
+   "t": 1796433739.353152
+  },
+  {
+   "i": 55,
+   "kind": "duplicate",
+   "code": 200,
+   "outcome": "duplicate",
+   "conn_errors": 0,
+   "t": 1796433739.353546
+  },
+  {
+   "i": 69,
+   "kind": "duplicate",
+   "code": 200,
+   "outcome": "duplicate",
+   "conn_errors": 0,
+   "t": 1796433739.355086
   },
   {
    "i": 48,
@@ -1120,7 +1112,15 @@
    "code": 200,
    "outcome": "duplicate",
    "conn_errors": 0,
-   "t": 1796355283.865694
+   "t": 1796433739.3576598
+  },
+  {
+   "i": 75,
+   "kind": "duplicate",
+   "code": 200,
+   "outcome": "duplicate",
+   "conn_errors": 0,
+   "t": 1796433739.358134
   },
   {
    "i": 47,
@@ -1128,7 +1128,7 @@
    "code": 200,
    "outcome": "duplicate",
    "conn_errors": 0,
-   "t": 1796355283.8663082
+   "t": 1796433739.358592
   },
   {
    "i": 33,
@@ -1136,7 +1136,7 @@
    "code": 200,
    "outcome": "duplicate",
    "conn_errors": 0,
-   "t": 1796355283.867095
+   "t": 1796433739.359194
   }
  ]
 }
