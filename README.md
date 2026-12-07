@@ -1,5 +1,7 @@
 # Exactly-once settlement of off-chain job results to an EVM escrow (reference build)
 
+[![CI](https://github.com/alexxietd-ai/evm-exactly-once-settlement/actions/workflows/ci.yml/badge.svg)](https://github.com/alexxietd-ai/evm-exactly-once-settlement/actions/workflows/ci.yml)
+
 A small reference build on public tools and a local chain; not production code.
 
 ## Question
