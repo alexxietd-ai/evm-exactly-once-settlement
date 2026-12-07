@@ -97,9 +97,13 @@ and 7070 (service API) must be free.
 (cd service && cargo build --release)
 python3 harness/run_acceptance.py faults /tmp/run_faults_7 7
 python3 harness/run_acceptance.py clean /tmp/run_clean
+python3 harness/check_run.py /tmp/run_faults_7   # exits 1 if any acceptance check fails
 # copy the run dirs into results/runs/, then:
 python3 harness/summarize.py
 ```
+
+GitHub Actions (`.github/workflows/ci.yml`) runs `forge test`, the Rust build and clippy, and the seed-7 fault
+run plus the clean run with `check_run.py` on every push to `main`.
 
 ## License
 MIT; see `LICENSE`. `contracts/lib/forge-std` is vendored under its own MIT/Apache-2.0 licenses.

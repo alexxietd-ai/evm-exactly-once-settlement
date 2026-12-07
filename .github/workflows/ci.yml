@@ -1,0 +1,79 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    name: Build and test (Foundry + Rust)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.10.1
+      - name: forge build and test
+        working-directory: contracts
+        run: |
+          forge build
+          forge test
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: service
+      - name: cargo build
+        working-directory: service
+        run: cargo build --release --locked
+      - name: cargo clippy
+        working-directory: service
+        run: cargo clippy --release --locked
+
+  acceptance:
+    name: Fault-injection acceptance (seed 7) and clean run
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.10.1
+      - name: forge build
+        working-directory: contracts
+        run: forge build
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: service
+      - name: cargo build
+        working-directory: service
+        run: cargo build --release --locked
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install harness dependencies
+        run: pip install -r harness/requirements.txt
+      - name: Fault run (25 kills, 10 duplicates, 5 RPC faults)
+        run: |
+          python3 harness/run_acceptance.py faults "$RUNNER_TEMP/run_faults_7" 7 > /dev/null
+          python3 harness/check_run.py "$RUNNER_TEMP/run_faults_7"
+      - name: Clean run (200 jobs)
+        run: |
+          python3 harness/run_acceptance.py clean "$RUNNER_TEMP/run_clean" > /dev/null
+          python3 harness/check_run.py "$RUNNER_TEMP/run_clean"
+      - name: Upload run outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: acceptance-runs
+          path: |
+            ${{ runner.temp }}/run_faults_7
+            ${{ runner.temp }}/run_clean
+          if-no-files-found: ignore
