@@ -101,23 +101,5 @@ python3 harness/run_acceptance.py clean /tmp/run_clean
 python3 harness/summarize.py
 ```
 
-## Known limitations
-Tested on a local anvil node only. Before real value, these would need work:
-- **Fees:** fixed (50 gwei max fee, 200k gas). A stuck transaction is resent but never replaced;
-  production needs fee bumping with the same nonce, tracking every signed variant.
-- **Throughput:** one settlement transaction in flight at a time (no nonce gaps, but about one
-  payment per block on a real chain).
-- **Reorgs:** a receipt or indexed event is treated as final; no confirmation depth.
-- **Indexer:** one `eth_getLogs` call from the cursor to head (real providers cap the range);
-  malformed logs would panic while holding the DB lock.
-- **Retries:** a settlement that reverts for a permanent reason is re-signed indefinitely;
-  `settle_attempts` is recorded but not capped.
-- **Verification:** exact output-hash match only; it shows the result matches what the requester
-  committed to, not that the computation ran correctly. Re-execution, attestation or proof-based
-  policies are not implemented.
-- **Operations:** no API authentication (the payee is fixed at funding, so the API cannot redirect
-  funds), signing key from an environment variable, single SQLite connection behind a mutex,
-  no metrics or alerting, no testnet deployment.
-
 ## License
 MIT; see `LICENSE`. `contracts/lib/forge-std` is vendored under its own MIT/Apache-2.0 licenses.
